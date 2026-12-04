@@ -1,4 +1,4 @@
-package org.example
+package org.example.gradebasic
 
 fun main() {
     print("Enter student score (0-100): ")
@@ -9,7 +9,13 @@ fun main() {
         return
     }
 
-    val grade =
-        if (score >= 90) "A" else if (score >= 75) "B" else if (score >= 50) "C" else if (score >= 30) "D" else "F"
+    val grade = when (score) {
+        in 90..100 -> "A"
+        in 75..89 -> "B"
+        in 50..74 -> "C"
+        in 30..49 -> "D"
+        else -> "F"
+    }
+
     println("Grade: $grade")
 }
