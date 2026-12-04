@@ -14,7 +14,19 @@ public class Main {
             return;
         }
 
-        String grade = (score >= 90) ? "A" : (score >= 75) ? "B" : (score >= 50) ? "C" : (score >= 30) ? "D" : "F";
+        String grade;
+        if (score >= 90) {
+            grade = "A";
+        } else if (score >= 75) {
+            grade = "B";
+        } else if (score >= 50) {
+            grade = "C";
+        } else if (score >= 30) {
+            grade = "D";
+        } else {
+            grade = "F";
+        }
+
         System.out.println("Grade: " + grade);
     }
 }
